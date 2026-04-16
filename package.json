@@ -1,0 +1,37 @@
+{
+	"name": "sveltekit-world-countries-tree",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"dev": "vite dev --open",
+		"build": "vite build",
+		"preview": "vite preview",
+		"lint": "prettier --check . && eslint .",
+		"format": "prettier --write ."
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^3.0.0",
+		"@sveltejs/kit": "^2.0.0",
+		"@sveltejs/vite-plugin-svelte": "^3.0.0",
+		"@tailwindcss/forms": "^0.5.11",
+		"@tailwindcss/typography": "^0.5.19",
+		"@tailwindcss/vite": "^4.1.18",
+		"@types/eslint": "^8.56.0",
+		"eslint": "^8.56.0",
+		"eslint-config-prettier": "^9.1.0",
+		"eslint-plugin-svelte": "^2.35.1",
+		"flowbite": "^4.0.1",
+		"flowbite-svelte": "^1.33.0",
+		"prettier": "^3.1.1",
+		"prettier-plugin-svelte": "^3.1.2",
+		"prettier-plugin-tailwindcss": "^0.7.2",
+		"svelte": "^4.2.7",
+		"tailwindcss": "^4.1.18",
+		"vite": "^5.0.3"
+	},
+	"type": "module",
+	"dependencies": {
+		"d3": "^7.9.0",
+		"open-props": "^1.7.4"
+	}
+}
